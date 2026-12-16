@@ -1,22 +1,45 @@
-# Ecole Globale: homepage UX analysis and redesign concept
+# Ecole Globale – Homepage UX Analysis & Redesign Concept
 
-UI/UX Design internship assignment. I reviewed the homepage of Ecole Globale International Girls' School (https://www.ecoleglobale.com/) as a first-time parent looking for admission information, then designed a proposed homepage.
+A UI/UX Design internship assignment focused on reviewing and improving the homepage experience of **Ecole Globale International Girls' School**.
 
-**Live concept:** https://YOUR-USERNAME.github.io/ecole-globale-ux-concept/
+I evaluated the school's website from the perspective of a first-time parent exploring admission information, then developed an independent homepage redesign concept to make the admission enquiry journey clearer and easier.
 
-## What is inside
-| File | What it is |
+**Original Website:** https://www.ecoleglobale.com/
+
+**Live Redesign Concept:** https://yashxchi.github.io/Ecole-Globale/
+
+## Project Deliverables
+
+| File | Description |
 |---|---|
-| `index.html` | Editable HTML/CSS desktop and mobile homepage concept (the live page) |
-| `docs/UI_UX_Analysis_Report.pdf` | Report: selection reasoning, persona, findings, one main improvement |
-| `docs/Design_Decisions.pdf` | Each design decision tied to a parent's need |
-| `images/Homepage_Wireframe.png` | Low-fidelity wireframe with the user journey |
-| `images/Homepage_UI_Concept.png` | High-fidelity desktop concept |
+| `index.html` | Responsive HTML/CSS homepage redesign concept |
+| `docs/UI_UX_Analysis_Report.pdf` | Website selection, parent perspective, UX observations and key findings |
+| `docs/Design_Decisions.pdf` | Design decisions and the user needs behind them |
+| `images/Homepage_Wireframe.png` | Low-fidelity homepage wireframe and user journey |
+| `images/Homepage_UI_Concept.png` | High-fidelity homepage design concept |
 
-## Main finding
-The Admission menu has three similar items plus a separate Enquire button, and it is unclear which is a free enquiry and which involves the registration fee. The concept adds a short free enquiry form in the hero, a three-step "how to apply" section, and simpler menu labels.
+## Key UX Finding
 
-## Notes
-- This is an independent concept for an assignment. It is not the school's official website and is not affiliated with it.
-- Photos, logo, map and testimonials are placeholders. The grade range and contact details come from the school's public website.
-- The review was based on the live homepage and Admission Procedure page. Mobile layout was checked for overflow only.
+The admission navigation contains multiple similar options alongside a separate enquiry button. This may make it difficult for a first-time parent to understand the difference between making an initial enquiry and proceeding with formal registration.
+
+### Proposed Improvement
+
+The redesign aims to simplify the admission journey through:
+
+- A more prominent admission enquiry section.
+- Clearer navigation labels.
+- A short enquiry form concept in the hero section.
+- A three-step explanation of the admission process.
+- A more structured homepage layout to help parents find essential information.
+
+## Design Approach
+
+The concept prioritises clarity, accessibility, visual hierarchy and a straightforward parent journey from the homepage to an admission enquiry.
+
+## Notes & Disclaimer
+
+- This is an independent UI/UX design concept created for an internship assignment. It is not the official website redesign and is not affiliated with Ecole Globale International Girls' School.
+- Some photographs, logo elements, map content and testimonials are placeholders.
+- The enquiry form and interactive elements are visual prototypes; they do not currently submit real enquiries.
+- The original website and its Admission Procedure page were used as references for the review.
+- Mobile layout was checked for overflow; full mobile navigation and interaction testing remain future improvements.
